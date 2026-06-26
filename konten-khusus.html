@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Konten Khusus - Civic Clarity LPSE</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "tertiary-container": "#1d1b16",
+                        "tertiary-fixed": "#e8e2d9",
+                        "on-background": "#1a1c1d",
+                        "inverse-surface": "#2f3132",
+                        "error": "#ba1a1a",
+                        "inverse-primary": "#c6c6c6",
+                        "surface-tint": "#5e5e5e",
+                        "surface-variant": "#e2e2e3",
+                        "surface-container-low": "#f3f3f4",
+                        "secondary": "#5d5e66",
+                        "tertiary-fixed-dim": "#cbc6bd",
+                        "on-surface-variant": "#47464b",
+                        "on-tertiary-container": "#88837c",
+                        "surface-dim": "#dadadb",
+                        "on-surface": "#1a1c1d",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-secondary-fixed": "#1a1b22",
+                        "secondary-fixed-dim": "#c6c6cf",
+                        "secondary-container": "#dfdfe8",
+                        "on-tertiary-fixed": "#1d1b16",
+                        "on-secondary-fixed-variant": "#45464e",
+                        "on-primary-fixed": "#1b1b1b",
+                        "surface-container": "#eeeeef",
+                        "on-tertiary": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "secondary-fixed": "#e2e2eb",
+                        "on-primary-container": "#848484",
+                        "primary-container": "#1b1b1b",
+                        "outline-variant": "#c8c5cb",
+                        "primary-fixed": "#e2e2e2",
+                        "surface-container-high": "#e8e8e9",
+                        "inverse-on-surface": "#f0f1f2",
+                        "error-container": "#ffdad6",
+                        "surface-container-lowest": "#ffffff",
+                        "surface": "#f9f9fa",
+                        "surface-bright": "#f9f9fa",
+                        "primary": "#000000",
+                        "tertiary": "#000000",
+                        "on-error": "#ffffff",
+                        "on-secondary-container": "#61626a",
+                        "on-secondary": "#ffffff",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-error-container": "#93000a",
+                        "outline": "#77767b",
+                        "surface-container-highest": "#e2e2e3",
+                        "background": "#f9f9fa",
+                        "on-tertiary-fixed-variant": "#494640",
+                        "crimson-red": "#dc143c" // Added custom accent color requested by user
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "40px",
+                        "gutter": "24px",
+                        "stack-sm": "8px",
+                        "margin-mobile": "16px",
+                        "stack-md": "16px",
+                        "stack-lg": "32px",
+                        "container-max": "1280px"
+                    },
+                    "fontFamily": {
+                        "headline-sm": ["Public Sans"],
+                        "headline-lg-mobile": ["Public Sans"],
+                        "body-lg": ["Public Sans"],
+                        "body-md": ["Public Sans"],
+                        "label-md": ["Public Sans"],
+                        "headline-md": ["Public Sans"],
+                        "headline-lg": ["Public Sans"]
+                    },
+                    "fontSize": {
+                        "headline-sm": ["16px", { "lineHeight": "24px", "fontWeight": "600" }],
+                        "headline-lg-mobile": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+                        "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-md": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-lg": ["30px", { "lineHeight": "38px", "letterSpacing": "-0.02em", "fontWeight": "700" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        body { font-family: 'Public Sans', sans-serif; }
+    </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-surface-container-lowest dark:bg-surface-container-high docked full-width top-0 border-b border-outline-variant flat no shadows sticky z-50">
+<div class="flex justify-between items-center max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop h-16">
+<div class="text-headline-md font-headline-md font-bold text-primary dark:text-inverse-primary">
+                Civic Clarity LPSE
+            </div>
+<!-- Desktop Navigation -->
+<ul class="hidden md:flex items-center space-x-8 font-label-md text-label-md">
+<li><a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-primary transition-opacity duration-150" href="index.html">Beranda</a></li>
+<li><a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-primary transition-opacity duration-150" href="cari-paket.html">Cari Paket</a></li>
+<li><a class="text-primary border-b-2 border-primary pb-1 Active: opacity-70 transition-all duration-150" href="konten-khusus.html">Konten Khusus</a></li>
+<li><a class="text-on-surface-variant opacity-80 hover:opacity-100 hover:text-primary transition-opacity duration-150" href="kontak.html">Kontak</a></li>
+</ul>
+<button class="bg-primary text-on-primary px-4 py-2 rounded font-label-md text-label-md hover:opacity-80 transition-opacity">
+                Login
+            </button>
+</div>
+</nav>
+<!-- Main Content -->
+<main class="flex-grow max-w-container-max mx-auto w-full px-margin-mobile md:px-margin-desktop py-stack-lg flex flex-col gap-stack-lg">
+<!-- Header Section -->
+<header class="flex flex-col gap-stack-sm md:w-2/3">
+<h1 class="font-headline-lg text-headline-lg md:text-headline-lg text-primary">Konten Khusus &amp; Pengumuman</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                Informasi terbaru, panduan sistem, dan pengumuman resmi terkait proses pengadaan barang dan jasa di lingkungan LPSE Banyumas.
+            </p>
+</header>
+<!-- Search/Filter Bar (Minimalist) -->
+<div class="flex items-center justify-between border-b border-outline-variant pb-stack-md">
+<div class="flex items-center gap-stack-sm text-on-surface-variant">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 0;">search</span>
+<input class="bg-transparent border-none focus:ring-0 font-body-md text-body-md w-64 placeholder-on-surface-variant opacity-80" placeholder="Cari pengumuman..." type="text"/>
+</div>
+<div class="flex gap-stack-sm">
+<button class="flex items-center gap-1 font-label-md text-label-md text-primary bg-surface-container-low px-3 py-1.5 rounded border border-outline-variant hover:bg-surface-container-highest transition-colors">
+<span class="material-symbols-outlined text-[16px]">filter_list</span> Filter
+                </button>
+</div>
+</div>
+<!-- News List (Bento-ish structured list) -->
+<div class="flex flex-col gap-stack-md">
+<!-- Item 1 -->
+<article class="group bg-surface-container-lowest border border-outline-variant rounded-lg p-stack-md hover:border-primary transition-colors flex flex-col md:flex-row gap-stack-md relative overflow-hidden">
+<div class="md:w-1/4 flex-shrink-0">
+<div class="bg-cover bg-center w-full h-48 md:h-full rounded bg-surface-container-low" data-alt="A modern, abstract digital illustration representing business registration and procurement in a light, corporate color palette with subtle geometric shapes and a bright, professional mood." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDESl-KIfn1RB8k_B2OIGKvR4Lwat5AEvzZ-MiugHO8FDKV8jDX74misQQqXxJRG0dFf8-EufhIxBxV6PGe0bTPAJRZWEVtm3NVDFVsABB-4E5pxhArznzSQQzNkO-7lqb-I64vt2cirmfGsB8VR9atYK1jlK675eHlCkXCz8i0PwDeo-Md2Pd1VFY2Exz06NXEwA0SOegnezBxtdwazVzIoyaiOr8-hyA_w7SY3rhMVw734CA8Al8iXv-WMy-CZOCLJse0YQA0TI8')"></div>
+</div>
+<div class="flex flex-col justify-between flex-grow gap-stack-sm">
+<div>
+<time class="font-label-md text-label-md text-on-surface-variant mb-1 block">10 Des 2023</time>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Pendaftaran Akun INAPROC untuk Pelaku Usaha Baru</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+                            Panduan lengkap langkah demi langkah bagi pelaku usaha baru yang ingin mendaftar dan mengaktifkan akun INAPROC. Pastikan Anda telah menyiapkan dokumen legalitas perusahaan yang dipersyaratkan.
+                        </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-crimson-red hover:underline mt-stack-sm w-max" href="artikel-detail.html">
+                        Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Item 2 -->
+<article class="group bg-surface-container-lowest border border-outline-variant rounded-lg p-stack-md hover:border-primary transition-colors flex flex-col md:flex-row gap-stack-md">
+<div class="flex flex-col justify-between flex-grow gap-stack-sm">
+<div>
+<div class="flex justify-between items-start mb-1">
+<time class="font-label-md text-label-md text-on-surface-variant block">05 Des 2023</time>
+<span class="bg-error-container text-on-error-container font-label-md text-[10px] px-2 py-0.5 rounded uppercase tracking-wider">Penting</span>
+</div>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Jadwal Pemeliharaan Server LPSE Rutin</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+                            Diberitahukan kepada seluruh pengguna sistem LPSE bahwa akan dilaksanakan pemeliharaan server rutin pada hari Sabtu, 16 Desember 2023, pukul 00:00 - 04:00 WIB. Sistem tidak dapat diakses selama proses ini berlangsung.
+                        </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-crimson-red hover:underline mt-stack-sm w-max" href="artikel-detail.html">
+                        Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Item 3 -->
+<article class="group bg-surface-container-lowest border border-outline-variant rounded-lg p-stack-md hover:border-primary transition-colors flex flex-col md:flex-row gap-stack-md relative overflow-hidden">
+<div class="md:w-1/4 flex-shrink-0 md:order-2">
+<div class="bg-cover bg-center w-full h-48 md:h-full rounded bg-surface-container-low" data-alt="A clean, minimalist 3D rendering of documents and secure folders on a pristine white desk, bathed in soft, diffused natural light, conveying transparency and administrative efficiency." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAwxywJcr10Fq1elnKXm8hfL0RHAlloTCMudBUnGVYB2bLzbAC4UHROPVARRr88fLHfPH0TI875IZ134UR-_rEb569KXTO8W5QTSQY4_t6jUoDpoT74YQdbmP5i-1oArwDvdEMe6nyFzy4DC2QO5BRNrpeoIRM_WRPSKlYMsLK1OB5bzIXPg_39TlVPq0kz5gjP1VWXBsVz9MnKmeicFHV-9XgpejrXBEkg7ky4KpN8cR1OHoAKnJ4jFmwcltBG1z_HZK14VIfbYa4')"></div>
+</div>
+<div class="flex flex-col justify-between flex-grow gap-stack-sm md:order-1">
+<div>
+<time class="font-label-md text-label-md text-on-surface-variant mb-1 block">28 Nov 2023</time>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Sosialisasi Perpres Pengadaan Barang/Jasa Terbaru</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+                            Materi sosialisasi Peraturan Presiden terbaru mengenai pedoman pengadaan barang dan jasa pemerintah kini dapat diunduh. Pelajari perubahan signifikan terkait batas nilai pengadaan langsung dan kewajiban penggunaan produk dalam negeri.
+                        </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-crimson-red hover:underline mt-stack-sm w-max" href="artikel-detail.html">
+                        Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+<!-- Item 4 (No Image) -->
+<article class="group bg-surface-container-lowest border border-outline-variant rounded-lg p-stack-md hover:border-primary transition-colors flex flex-col md:flex-row gap-stack-md">
+<div class="flex flex-col justify-between flex-grow gap-stack-sm">
+<div>
+<time class="font-label-md text-label-md text-on-surface-variant mb-1 block">15 Nov 2023</time>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Penambahan Fitur E-Kontrak pada Sistem SPSE 4.5</h2>
+<p class="font-body-md text-body-md text-on-surface-variant line-clamp-2">
+                            Sistem Pengadaan Secara Elektronik (SPSE) versi 4.5 kini dilengkapi dengan fitur e-Kontrak yang memfasilitasi penandatanganan dokumen kontrak secara digital. Fitur ini diharapkan dapat mempercepat proses administrasi.
+                        </p>
+</div>
+<a class="inline-flex items-center gap-1 font-label-md text-label-md text-crimson-red hover:underline mt-stack-sm w-max" href="artikel-detail.html">
+                        Read More <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+</a>
+</div>
+</article>
+</div>
+<!-- Pagination -->
+<div class="flex justify-center items-center gap-2 mt-stack-md">
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded bg-primary text-on-primary font-label-md">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-label-md">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-label-md">3</button>
+<span class="text-on-surface-variant">...</span>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low font-label-md">8</button>
+<button class="w-8 h-8 flex items-center justify-center rounded border border-outline-variant text-on-surface-variant hover:bg-surface-container-low">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-tertiary-container border-t border-outline-variant full-width mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center py-stack-lg px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+<div class="mb-stack-md md:mb-0 text-center md:text-left text-on-surface dark:text-on-tertiary-container">
+<div class="font-headline-sm text-headline-sm font-bold text-primary dark:text-inverse-primary mb-2">
+                    Civic Clarity LPSE
+                </div>
+<div class="font-body-md text-body-md">
+                    © 2024 Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah (LKPP). Seluruh Hak Cipta Dilindungi.
+                </div>
+</div>
+<ul class="flex flex-wrap justify-center gap-x-6 gap-y-2 font-label-md text-label-md text-on-secondary-fixed-variant">
+<li><a class="hover:text-primary transition-colors duration-150" href="#">Panduan</a></li>
+<li><a class="hover:text-primary transition-colors duration-150" href="#">Bantuan</a></li>
+<li><a class="hover:text-primary transition-colors duration-150" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-primary transition-colors duration-150" href="#">Syarat &amp; Ketentuan</a></li>
+</ul>
+</div>
+</footer>
+</body></html>
